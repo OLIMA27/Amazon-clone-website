@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.headersection{
+    background: linear-gradient(to right,black,navy);
+}
+.header{
+    display: flex;
+    gap: 40%;
+    padding: 20px 0px 20px 20px;
+    color: white;
+    align-items: center;
+    padding-top: 20px;
+}
+.div1{
+    display: flex;
+    gap: 20px;
+    color: white;
+}
+.div1 h4:hover{
+    text-decoration: underline;
+}
+.container2{
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+.container2 button{
+    padding:10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.div2{
+    padding-left: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+.div2 h1{
+    margin-top: 90px;
+    margin-left: 20px;
+    width: 70%;
+}
+.div2 h3{
+    margin-top: 40px;
+    margin-left: 20px;
+    width: 70%;
+}
+.div2 button{
+    padding: 15px;
+    background-color: white;
+    color: black;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+.section{
+    display: flex;
+    height: 500px;
+    background-image: url(https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg);
+    width: 100%;
+    background-size: cover;
+}
+.main{
+    background-image: url(https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    height: 400px;
+}
+.main button{
+    padding: 15px 20px;
+    background-color: white;
+    color: black;
+    margin-left: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.main h1{
+    padding: 80px 0 0 50px;
+    width: 30%;
+}
+.main h3{
+     padding: 40px 0 0 50px;
+}
+.main button{
+    padding: 10px 20px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.container3{
+    background-color: black;
+    color: white;
+    display: flex;
+    gap: 2%;
+}
+.content31 h1{
+    margin-left: 80px;
+    letter-spacing: 2px;
+    width: 90%;
+    margin-top: 80px;
+}
+.content31 h3{
+    margin-left: 90px;
+    width: 80%;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
+.images1{
+    display: flex;
+    margin-top: 90px;
+    gap: 10px;
+    margin-right: 20px;
+  
+}
+.img1 img{
+    width: 200px;
+      border-radius: 10px;
+      transition: ease-in 2s;
+}
+.images2{
+    display: flex;
+    margin-top: 20px;
+    gap: 10px;
+  
+}
+.images3{
+    display: flex;
+    margin-top: 20px;
+    gap: 10px;
+  
+}
+.img1 img:hover{
+    transform: scale(1.1);
+    box-shadow: 10px 10px 20px whitesmoke;
+}
+.footer img{
+    width: 10%;
+}
+.footer{
+    background-color: rgb(84, 82, 81);
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+    padding-bottom: 20px;
+}
+.para{
+    display: flex;
+    margin-left: 38%;
+    gap: 10px;
+    padding-bottom: 20px;
+    color: blue;
+}
